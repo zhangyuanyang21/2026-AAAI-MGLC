@@ -1,0 +1,55 @@
+seed: 0
+device: auto
+output_dir: runs/bdgp
+
+data:
+  root: /root/autodl-tmp/zyy/data
+  path: data/BDGP.mat
+  name: BDGP
+  views_key: null
+  labels_key: null
+  normalize: standard
+
+model:
+  latent_dim: 128
+  encoder_hidden: [500, 500]
+  decoder_hidden: [500, 500]
+  dropout: 0.0
+  # CUDA-free fallback used on the AutoDL torch 1.12.1/cu116 + nvcc 11.3 environment.
+  mamba_backend: mixer
+  mamba_expand: 2
+  mamba_conv_kernel: 3
+  classifier_type: cosine
+  classifier_scale: 10.0
+  classifier_hidden: 0
+  use_cvl: true
+  use_gsm: true
+  use_lsm: true
+  use_cmf: true
+
+train:
+  batch_size: 256
+  pretrain_epochs: 200
+  epochs: 40
+  lr: 0.0003
+  weight_decay: 0.0
+  knn_k: 8
+  xi: 0.8
+  tau: 1.0
+  lambda_fcc: 1.0
+  lambda_scc: 1.0
+  lambda_pre_contrast: 0.0
+  pre_contrast_tau: 0.5
+  lambda_dec: 1.0
+  lambda_balance: 1.0
+  lambda_entropy: 0.05
+  lambda_pseudo: 0.0
+  init_classifier: kmeans
+  init_features: fused
+  pseudo_label_source: fused
+  pseudo_update_interval: 10
+  diagnose_kmeans: true
+  grad_clip: 5.0
+  eval_every: 5
+  early_stop_patience: 20
+  save_best: true

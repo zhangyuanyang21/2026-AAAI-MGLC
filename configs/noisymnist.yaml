@@ -1,0 +1,12 @@
+data:
+  path: data/NoisyMNIST.mat
+  name: NoisyMNIST
+  normalize: minmax
+model:
+  latent_dim: 128
+train:
+  batch_size: 256
+  pretrain_epochs: 200
+  epochs: 100
+  knn_k: 8
+  xi: 0.8

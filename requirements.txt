@@ -1,0 +1,9 @@
+numpy>=1.23
+scipy>=1.9
+scikit-learn>=1.1
+PyYAML>=6.0
+h5py>=3.8
+tqdm>=4.64
+torch>=2.1
+# Optional: use the official CUDA Mamba backend when available.
+# mamba-ssm>=2.2
