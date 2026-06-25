@@ -6,7 +6,7 @@ This repository is a PyTorch reproduction of **Mamba-Driven Multi-View Discrimin
 
 The original implementation was lost because the previous server failed and the code could not be recovered. This repository is therefore a reimplementation reconstructed from the paper, appendix, and experimental descriptions.
 
-Due to limited time, we have currently completed and tuned the reproduction only for the **BDGP** dataset.
+Due to limited time, we have currently completed the reproduction only for the **BDGP** dataset.
 
 Configurations for the other datasets are provided as initial templates, but they have not yet been fully tuned or verified. Reproducing results on Mfeat, HW, WebKB, NoisyMNIST, YouTubeFace, Aloideep, and 100leaves will require further dataset-specific debugging and hyperparameter adjustment.
 
